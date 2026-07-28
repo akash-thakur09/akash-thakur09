@@ -11,12 +11,12 @@
 </p>
 
 <h3 align="center">
-Full Stack Developer
-Building Scalable Web Applications
-React • Node.js • FastAPI
-Exploring AI Engineering
-Open Source Enthusiast
+Full Stack Developer • React • Node.js • FastAPI
 </h3>
+
+<p align="center">
+Building scalable web applications • Exploring AI Engineering • Open Source Enthusiast
+</p>
 
 <p align="center">
 
@@ -78,7 +78,7 @@ Open Source Enthusiast
 ## 👨‍💻 Developer
 
 ```typescript
-const akash = {
+const developerProfile = {
     role: "Full Stack Developer",
     experience: "2+ Years",
 
@@ -290,7 +290,7 @@ const akash = {
 
 ### Production-grade collaborative document editor inspired by Google Docs and Notion.
 
-A production-grade collaborative editor inspired by Google Docs and Notion, built with modern web technologies and real-time synchronization.
+Designed to deliver seamless real-time collaboration using CRDTs, secure authentication, offline persistence, and a scalable backend architecture..
 
 ### 🚀 Key Features
 
@@ -313,7 +313,7 @@ A production-grade collaborative editor inspired by Google Docs and Notion, buil
 <br>
 
 <a href="https://github.com/akash-thakur09/ShareSpace-UI">
-    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github">
+    <img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github">
 </a>
 
 </td>
@@ -324,7 +324,7 @@ A production-grade collaborative editor inspired by Google Docs and Notion, buil
 
 ### Modern MERN platform that simplifies property listing and tenant booking.
 
-A MERN application connecting landlords and tenants with a clean booking workflow and role-based access control.
+Designed to simplify property discovery, booking requests, and tenant management through a responsive interface and secure REST APIs.
 
 ### 🚀 Key Features
 
@@ -345,7 +345,7 @@ A MERN application connecting landlords and tenants with a clean booking workflo
 <br>
 
 <a href="https://github.com/akash-thakur09/RoomEase---Room-on-Rent">
-    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github">
+    <img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github">
 </a>
 
 </td>
@@ -406,6 +406,13 @@ Whether you're interested in **Full Stack Development**, **Backend Engineering**
 
 ---
 
+
 <p align="center">
 Designed & Built by <strong>Akash Thakur</strong> ❤️
+</p>
+
+<p align="center">
+
+<sub>Always learning. Always building.</sub>
+
 </p>
