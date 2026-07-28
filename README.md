@@ -239,7 +239,6 @@ const developerProfile = {
 </tr>
 
 </table>
----
 
 # 💡 Engineering Philosophy
 
@@ -272,7 +271,6 @@ const developerProfile = {
 
 </tr>
 </table>
----
 
 # 🚀 Proof of Work
 
