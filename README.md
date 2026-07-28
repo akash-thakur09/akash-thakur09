@@ -75,7 +75,7 @@ Building scalable web applications • Exploring AI Engineering • Open Source 
 
 <td width="62%" valign="top">
 
-## 👨‍💻 Developer
+## 👨‍💻 About Me
 
 ```typescript
 const developerProfile = {
@@ -116,7 +116,7 @@ const developerProfile = {
 
 ---
 
-# ⚙️ Tech Ecosystem
+# 🛠 Tech Stack
 
 <table>
 
