@@ -272,6 +272,8 @@ const developerProfile = {
 </tr>
 </table>
 
+---
+
 # 🚀 Proof of Work
 
 <table>
@@ -335,6 +337,7 @@ Designed to simplify property discovery, booking requests, and tenant management
 - ✅ Search and filter functionality
 - ✅ Responsive user interface
 - ✅ RESTful backend APIs
+---
 
 ### 🛠 Tech Stack
 
