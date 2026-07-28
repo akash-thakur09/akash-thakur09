@@ -253,4 +253,81 @@ Power BI
 
 </table>
 
+---
+
+# ⭐ Featured Projects
+
+<table>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 📄 ShareSpace
+
+### Real-Time Collaborative Document Editor
+
+A production-grade collaborative editor inspired by Google Docs and Notion, built with modern web technologies and real-time synchronization.
+
+### 🚀 Key Features
+
+- Real-time collaboration using **Yjs (CRDT)**
+- Rich text editing with **TipTap**
+- JWT Authentication & Role-Based Access
+- PostgreSQL + Redis architecture
+- Offline support with IndexedDB
+- Dockerized deployment
+
+### 🛠 Tech Stack
+
+`React`
+`TypeScript`
+`NestJS`
+`PostgreSQL`
+`Redis`
+`Docker`
+
+<br>
+
+<a href="https://github.com/akash-thakur09/ShareSpace-UI">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github">
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🏠 RoomEase
+
+### Smart Room Rental Platform
+
+A MERN application connecting landlords and tenants with a clean booking workflow and role-based access control.
+
+### 🚀 Key Features
+
+- Secure Authentication
+- Room Listings
+- Booking Requests
+- Search & Filters
+- Responsive UI
+- REST API
+
+### 🛠 Tech Stack
+
+`React`
+`Node.js`
+`Express`
+`MongoDB`
+
+<br>
+
+<a href="https://github.com/akash-thakur09/RoomEase---Room-on-Rent">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github">
+</a>
+
+</td>
+
+</tr>
+
+</table>
 
