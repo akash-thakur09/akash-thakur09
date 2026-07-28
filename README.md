@@ -11,7 +11,11 @@
 </p>
 
 <h3 align="center">
-Full Stack Software Developer | React • Node.js • FastAPI • AI Engineering
+Full Stack Developer
+Building Scalable Web Applications
+React • Node.js • FastAPI
+Exploring AI Engineering
+Open Source Enthusiast
 </h3>
 
 <p align="center">
@@ -59,7 +63,7 @@ Full Stack Software Developer | React • Node.js • FastAPI • AI Engineering
 
 ### Akash Thakur
 
-**Full Stack Software Developer**
+**Full Stack Developer**
 
 📍 India
 
@@ -81,6 +85,12 @@ const developer = {
     role: "Full Stack Software Developer",
 
     experience: "2+ Years",
+
+    focus: [
+        "Backend Engineering",
+        "AI Engineering",
+        "System Design"
+    ],
 
     building: [
         "Enterprise Web Applications",
@@ -143,49 +153,49 @@ const developer = {
 
 <td align="center">
 
-React
+`React`
 
-TypeScript
+`TypeScript`
 
-Next.js
+`Next.js`
 
-Tailwind CSS
+`Tailwind CSS`
 
-HTML5
+`HTML5`
 
-CSS3
-
-</td>
-
-<td align="center">
-
-Node.js
-
-Express.js
-
-NestJS
-
-FastAPI
-
-REST APIs
-
-JWT Authentication
+`CSS3`
 
 </td>
 
 <td align="center">
 
-PostgreSQL
+`Node.js`
 
-MongoDB
+`Express.js`
 
-Redis
+`NestJS`
 
-SQL
+`FastAPI`
 
-TypeORM
+`REST APIs`
 
-Mongoose
+`JWT Authentication`
+
+</td>
+
+<td align="center">
+
+`PostgreSQL`
+
+`MongoDB`
+
+`Redis`
+
+`SQL`
+
+`TypeORM`
+
+`Mongoose`
 
 </td>
 
@@ -211,51 +221,83 @@ Mongoose
 
 <td align="center">
 
-LangChain
+`LangChain`
 
-LangGraph
+`LangGraph`
 
-RAG
+`RAG`
 
-Prompt Engineering
+`Prompt Engineering`
 
-Vector Databases
-
-</td>
-
-<td align="center">
-
-Docker
-
-GitHub Actions
-
-Linux
-
-Nginx
+`Vector Databases`
 
 </td>
 
 <td align="center">
 
-Git
+`Docker`
 
-VS Code
+`GitHub Actions`
 
-Postman
+`Linux`
 
-Figma
+`Nginx`
 
-Power BI
+</td>
+
+<td align="center">
+
+`Git`
+
+`VS Code`
+
+`Postman`
+
+`Figma`
+
+`Power BI`
 
 </td>
 
 </tr>
 
 </table>
-
 ---
 
-# ⭐ Featured Projects
+# 💡 Engineering Philosophy
+
+> *"Technology changes every year. Good engineering principles don't."*
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🧠 I Believe
+
+- Build software for people, not just machines.
+- Simplicity scales better than complexity.
+- Readability is a long-term investment.
+- Every feature should solve a real problem.
+
+</td>
+
+<td width="50%" valign="top">
+
+### ⚙️ I Practice
+
+- Design before implementation.
+- Keep components reusable and modular.
+- Measure before optimizing.
+- Learn by building real projects.
+
+</td>
+
+</tr>
+</table>
+---
+
+# 🚀 Proof of Work
 
 <table>
 
@@ -265,7 +307,7 @@ Power BI
 
 ## 📄 ShareSpace
 
-### Real-Time Collaborative Document Editor
+### Production-grade collaborative document editor inspired by Google Docs and Notion.
 
 A production-grade collaborative editor inspired by Google Docs and Notion, built with modern web technologies and real-time synchronization.
 
@@ -299,7 +341,7 @@ A production-grade collaborative editor inspired by Google Docs and Notion, buil
 
 ## 🏠 RoomEase
 
-### Smart Room Rental Platform
+### Modern MERN platform that simplifies property listing and tenant booking.
 
 A MERN application connecting landlords and tenants with a clean booking workflow and role-based access control.
 
@@ -333,7 +375,7 @@ A MERN application connecting landlords and tenants with a clean booking workflo
 
 ---
 
-# 🎯 Current Mission
+# 🚀 Currently Exploring
 
 ```text
 ╔══════════════════════════════════════════════════════════════════════╗
@@ -342,11 +384,11 @@ A MERN application connecting landlords and tenants with a clean booking workflo
 
   • Scalable Full Stack Applications
   • Enterprise Backend Systems
-  • Production Ready REST APIs
+  • Production-Ready REST APIs
 
 ──────────────────────────────────────────────────────────────────────
 
-📚 LEARNING
+📚 EXPLORING
 
   • AI Engineering
   • LangChain & LangGraph
@@ -355,7 +397,7 @@ A MERN application connecting landlords and tenants with a clean booking workflo
 
 ──────────────────────────────────────────────────────────────────────
 
-🎯 2026 GOALS
+🎯 NEXT MILESTONES
 
   [ ] Build Production-Grade AI Applications
 
@@ -367,11 +409,22 @@ A MERN application connecting landlords and tenants with a clean booking workflo
 
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
+---
 
+# 🤝 Let's Build Something Meaningful
 
+I enjoy building scalable software, exploring AI, and solving real engineering problems.
 
+Whether you're interested in **Full Stack Development**, **Backend Engineering**, **AI Applications**, or simply exchanging ideas about technology, I'd love to connect.
 
+### 📫 Connect with Me
 
+- 💼 **LinkedIn**: https://www.linkedin.com/in/thakur-aakash/
+- 📧 **Email**: akash0218.nitt@gmail.com
+- 💻 **GitHub**: https://github.com/akash-thakur09
 
+---
 
-
+<p align="center">
+Designed & Built by <strong>Akash Thakur</strong> ❤️
+</p>
