@@ -123,3 +123,134 @@ const developer = {
 </tr>
 </table>
 
+---
+
+# ⚙️ Tech Ecosystem
+
+<table>
+
+<tr>
+
+<th align="center">💻 Frontend</th>
+
+<th align="center">⚙️ Backend</th>
+
+<th align="center">🗄️ Database</th>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+React
+
+TypeScript
+
+Next.js
+
+Tailwind CSS
+
+HTML5
+
+CSS3
+
+</td>
+
+<td align="center">
+
+Node.js
+
+Express.js
+
+NestJS
+
+FastAPI
+
+REST APIs
+
+JWT Authentication
+
+</td>
+
+<td align="center">
+
+PostgreSQL
+
+MongoDB
+
+Redis
+
+SQL
+
+TypeORM
+
+Mongoose
+
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<table>
+
+<tr>
+
+<th align="center">🤖 AI / ML</th>
+
+<th align="center">☁️ DevOps</th>
+
+<th align="center">🛠 Tools</th>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+LangChain
+
+LangGraph
+
+RAG
+
+Prompt Engineering
+
+Vector Databases
+
+</td>
+
+<td align="center">
+
+Docker
+
+GitHub Actions
+
+Linux
+
+Nginx
+
+</td>
+
+<td align="center">
+
+Git
+
+VS Code
+
+Postman
+
+Figma
+
+Power BI
+
+</td>
+
+</tr>
+
+</table>
+
+
