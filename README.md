@@ -50,8 +50,6 @@ Building scalable web applications • Exploring AI Engineering • Open Source 
 
 </p>
 
----
-
 <table>
 <tr>
 
@@ -113,8 +111,6 @@ const developerProfile = {
 
 </tr>
 </table>
-
----
 
 # 🛠 Tech Stack
 
