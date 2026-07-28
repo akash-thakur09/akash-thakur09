@@ -78,52 +78,33 @@ Open Source Enthusiast
 ## 👨‍💻 Developer
 
 ```typescript
-const developer = {
-
-    name: "Akash Thakur",
-
-    role: "Full Stack Software Developer",
-
+const akash = {
+    role: "Full Stack Developer",
     experience: "2+ Years",
 
-    focus: [
-        "Backend Engineering",
-        "AI Engineering",
-        "System Design"
-    ],
-
-    building: [
+    currentlyBuilding: [
         "Enterprise Web Applications",
-        "REST APIs",
-        "Backend Systems"
+        "Scalable Backend APIs",
+        "AI-powered Applications"
     ],
 
-    expertise: {
-        frontend: [
-            "React",
-            "TypeScript",
-            "Next.js"
-        ],
-
-        backend: [
-            "Node.js",
-            "Express",
-            "NestJS",
-            "FastAPI"
-        ],
-
-        databases: [
-            "PostgreSQL",
-            "MongoDB",
-            "Redis"
-        ]
+    coreExpertise: {
+        frontend: ["React", "TypeScript", "Next.js"],
+        backend: ["Node.js", "NestJS", "FastAPI"],
+        databases: ["PostgreSQL", "MongoDB", "Redis"]
     },
 
-    currentlyLearning: [
+    exploring: [
         "AI Engineering",
+        "LangChain",
         "LangGraph",
-        "RAG",
         "System Design"
+    ],
+
+    engineeringFocus: [
+        "Scalability",
+        "Clean Architecture",
+        "Developer Experience"
     ]
 }
 ```
