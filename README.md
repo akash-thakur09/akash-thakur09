@@ -75,7 +75,7 @@ Building scalable web applications • Exploring AI Engineering • Open Source 
 
 <td width="62%" valign="top">
 
-## 👨‍💻 Developer
+## 👨‍💻 About Me
 
 ```typescript
 const developerProfile = {
@@ -116,7 +116,7 @@ const developerProfile = {
 
 ---
 
-# ⚙️ Tech Ecosystem
+# 🛠 Tech Stack
 
 <table>
 
@@ -288,33 +288,35 @@ const developerProfile = {
 
 ## 📄 ShareSpace
 
+<p>
+  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Type-Personal_Project-blue?style=flat-square" />
+</p>
+
 ### Production-grade collaborative document editor inspired by Google Docs and Notion.
 
 Designed to deliver seamless real-time collaboration using CRDTs, secure authentication, offline persistence, and a scalable backend architecture..
 
-### 🚀 Key Features
+### ✨ Highlights
 
-- Real-time collaboration using **Yjs (CRDT)**
-- Rich text editing with **TipTap**
-- JWT Authentication & Role-Based Access
-- PostgreSQL + Redis architecture
-- Offline support with IndexedDB
-- Dockerized deployment
+- ✅ Real-time collaboration using **Yjs (CRDT)**
+- ✅ Rich text editing with **TipTap**
+- ✅ JWT Authentication & RBAC
+- ✅ PostgreSQL + Redis architecture
+- ✅ Offline support with IndexedDB
+- ✅ Dockerized deployment
 
 ### 🛠 Tech Stack
 
-`React`
-`TypeScript`
-`NestJS`
-`PostgreSQL`
-`Redis`
-`Docker`
+`React` • `TypeScript` • `NestJS` • `PostgreSQL` • `Redis` • `Docker`
 
 <br>
 
+<p align="center">
 <a href="https://github.com/akash-thakur09/ShareSpace-UI">
-    <img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github">
 </a>
+</p>
 
 </td>
 
@@ -322,31 +324,35 @@ Designed to deliver seamless real-time collaboration using CRDTs, secure authent
 
 ## 🏠 RoomEase
 
+<p>
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Type-Personal_Project-blue?style=flat-square" />
+</p>
+
 ### Modern MERN platform that simplifies property listing and tenant booking.
 
 Designed to simplify property discovery, booking requests, and tenant management through a responsive interface and secure REST APIs.
 
-### 🚀 Key Features
+### ✨ Highlights
 
-- Secure Authentication
-- Room Listings
-- Booking Requests
-- Search & Filters
-- Responsive UI
-- REST API
+- ✅ Secure authentication with role-based access
+- ✅ Property listing and management
+- ✅ Booking request workflow
+- ✅ Search and filter functionality
+- ✅ Responsive user interface
+- ✅ RESTful backend APIs
 
 ### 🛠 Tech Stack
 
-`React`
-`Node.js`
-`Express`
-`MongoDB`
+`React` • `Node.js` • `Express.js` • `MongoDB` • `JWT` • `Mongoose`
 
 <br>
 
+<p align="center">
 <a href="https://github.com/akash-thakur09/RoomEase---Room-on-Rent">
-    <img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github">
 </a>
+</p>
 
 </td>
 
