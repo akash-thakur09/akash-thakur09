@@ -1,0 +1,51 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+
+      <stop offset="0%" stop-color="#0D1117"/>
+
+      <stop offset="100%" stop-color="#161B22"/>
+
+    </linearGradient>
+
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+
+  <text
+      x="80"
+      y="120"
+      fill="#F0F6FC"
+      font-size="46"
+      font-family="Arial"
+      font-weight="700">
+
+      AKASH THAKUR
+
+  </text>
+
+  <text
+      x="80"
+      y="165"
+      fill="#58A6FF"
+      font-size="24"
+      font-family="Arial">
+
+      Full Stack Software Developer
+
+  </text>
+
+  <text
+      x="80"
+      y="205"
+      fill="#8B949E"
+      font-size="18"
+      font-family="Arial">
+
+      React • Node.js • FastAPI • PostgreSQL • AI
+
+  </text>
+
+</svg>
