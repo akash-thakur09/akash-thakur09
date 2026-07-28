@@ -331,3 +331,47 @@ A MERN application connecting landlords and tenants with a clean booking workflo
 
 </table>
 
+---
+
+# 🎯 Current Mission
+
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+
+🚀 BUILDING
+
+  • Scalable Full Stack Applications
+  • Enterprise Backend Systems
+  • Production Ready REST APIs
+
+──────────────────────────────────────────────────────────────────────
+
+📚 LEARNING
+
+  • AI Engineering
+  • LangChain & LangGraph
+  • Retrieval-Augmented Generation (RAG)
+  • Advanced System Design
+
+──────────────────────────────────────────────────────────────────────
+
+🎯 2026 GOALS
+
+  [ ] Build Production-Grade AI Applications
+
+  [ ] Contribute to Open Source
+
+  [ ] Master Distributed Backend Systems
+
+  [ ] Learn Kubernetes & Cloud Deployment
+
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+
+
+
+
+
+
+
