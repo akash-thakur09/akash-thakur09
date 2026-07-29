@@ -1,0 +1,16 @@
+<svg width="900" height="64" viewBox="0 0 900 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="16" width="4" height="32" rx="2" fill="#BC8CFF" filter="url(#glow)"/>
+  <text x="20" y="26" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2.5">DEVELOPER DASHBOARD</text>
+  <text x="20" y="52" fill="#F0F6FC" font-family="Segoe UI,sans-serif"
+        font-size="26" font-weight="700" letter-spacing="-0.5">Current Focus</text>
+  <circle cx="218" cy="43" r="2.5" fill="#BC8CFF" opacity="0.6"/>
+  <circle cx="230" cy="43" r="2" fill="#BC8CFF" opacity="0.35"/>
+  <circle cx="240" cy="43" r="1.5" fill="#BC8CFF" opacity="0.15"/>
+</svg>

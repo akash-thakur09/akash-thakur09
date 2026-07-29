@@ -1,0 +1,120 @@
+<svg width="900" height="300" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="iconGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="300" rx="16" fill="#161B22" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Category headers & tech pills -->
+
+  <!-- ROW 1: Frontend -->
+  <text x="40" y="44" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">FRONTEND</text>
+  <line x1="40" y1="52" x2="860" y2="52" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Tech pill helper: each pill is 100x32, spaced 110 apart starting x=40 -->
+  <!-- React -->
+  <rect x="40" y="62" width="100" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="40" y="62" width="100" height="2" rx="1" fill="#58A6FF" opacity="0.7"/>
+  <text x="90" y="83" fill="#58A6FF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">React</text>
+
+  <!-- TypeScript -->
+  <rect x="150" y="62" width="110" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="150" y="62" width="110" height="2" rx="1" fill="#58A6FF" opacity="0.7"/>
+  <text x="205" y="83" fill="#58A6FF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">TypeScript</text>
+
+  <!-- Next.js -->
+  <rect x="270" y="62" width="96" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="270" y="62" width="96" height="2" rx="1" fill="#F0F6FC" opacity="0.4"/>
+  <text x="318" y="83" fill="#F0F6FC" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Next.js</text>
+
+  <!-- Tailwind -->
+  <rect x="376" y="62" width="110" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="376" y="62" width="110" height="2" rx="1" fill="#38BDF8" opacity="0.7"/>
+  <text x="431" y="83" fill="#38BDF8" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Tailwind</text>
+
+  <!-- HTML5 -->
+  <rect x="496" y="62" width="80" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="496" y="62" width="80" height="2" rx="1" fill="#FFA657" opacity="0.7"/>
+  <text x="536" y="83" fill="#FFA657" font-family="Consolas,monospace" font-size="13" text-anchor="middle">HTML5</text>
+
+  <!-- CSS3 -->
+  <rect x="586" y="62" width="76" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="586" y="62" width="76" height="2" rx="1" fill="#58A6FF" opacity="0.5"/>
+  <text x="624" y="83" fill="#8B949E" font-family="Consolas,monospace" font-size="13" text-anchor="middle">CSS3</text>
+
+  <!-- ROW 2: Backend -->
+  <text x="40" y="130" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">BACKEND &amp; DATABASE</text>
+  <line x1="40" y1="138" x2="860" y2="138" stroke="#21262D" stroke-width="1"/>
+
+  <rect x="40" y="148" width="90" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="40" y="148" width="90" height="2" rx="1" fill="#7EE787" opacity="0.7"/>
+  <text x="85" y="169" fill="#7EE787" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Node.js</text>
+
+  <rect x="140" y="148" width="96" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="140" y="148" width="96" height="2" rx="1" fill="#7EE787" opacity="0.5"/>
+  <text x="188" y="169" fill="#7EE787" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Express.js</text>
+
+  <rect x="246" y="148" width="80" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="246" y="148" width="80" height="2" rx="1" fill="#E0234E" opacity="0.7"/>
+  <text x="286" y="169" fill="#F0F6FC" font-family="Consolas,monospace" font-size="13" text-anchor="middle">NestJS</text>
+
+  <rect x="336" y="148" width="86" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="336" y="148" width="86" height="2" rx="1" fill="#009688" opacity="0.7"/>
+  <text x="379" y="169" fill="#7EE787" font-family="Consolas,monospace" font-size="13" text-anchor="middle">FastAPI</text>
+
+  <rect x="432" y="148" width="104" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="432" y="148" width="104" height="2" rx="1" fill="#336791" opacity="0.8"/>
+  <text x="484" y="169" fill="#58A6FF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">PostgreSQL</text>
+
+  <rect x="546" y="148" width="86" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="546" y="148" width="86" height="2" rx="1" fill="#7EE787" opacity="0.5"/>
+  <text x="589" y="169" fill="#FFA657" font-family="Consolas,monospace" font-size="13" text-anchor="middle">MongoDB</text>
+
+  <rect x="642" y="148" width="66" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="642" y="148" width="66" height="2" rx="1" fill="#DC382D" opacity="0.7"/>
+  <text x="675" y="169" fill="#FFA657" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Redis</text>
+
+  <!-- ROW 3: AI + DevOps -->
+  <text x="40" y="218" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">AI / DEVOPS / TOOLS</text>
+  <line x1="40" y1="226" x2="860" y2="226" stroke="#21262D" stroke-width="1"/>
+
+  <rect x="40" y="236" width="100" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="40" y="236" width="100" height="2" rx="1" fill="#BC8CFF" opacity="0.7"/>
+  <text x="90" y="257" fill="#BC8CFF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">LangChain</text>
+
+  <rect x="150" y="236" width="104" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="150" y="236" width="104" height="2" rx="1" fill="#BC8CFF" opacity="0.5"/>
+  <text x="202" y="257" fill="#BC8CFF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">LangGraph</text>
+
+  <rect x="264" y="236" width="60" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="264" y="236" width="60" height="2" rx="1" fill="#BC8CFF" opacity="0.4"/>
+  <text x="294" y="257" fill="#BC8CFF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">RAG</text>
+
+  <rect x="334" y="236" width="80" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="334" y="236" width="80" height="2" rx="1" fill="#2496ED" opacity="0.7"/>
+  <text x="374" y="257" fill="#58A6FF" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Docker</text>
+
+  <rect x="424" y="236" width="70" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="424" y="236" width="70" height="2" rx="1" fill="#F0F6FC" opacity="0.3"/>
+  <text x="459" y="257" fill="#8B949E" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Linux</text>
+
+  <rect x="504" y="236" width="60" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="504" y="236" width="60" height="2" rx="1" fill="#F0F6FC" opacity="0.3"/>
+  <text x="534" y="257" fill="#8B949E" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Git</text>
+
+  <rect x="574" y="236" width="66" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="574" y="236" width="66" height="2" rx="1" fill="#FFA657" opacity="0.5"/>
+  <text x="607" y="257" fill="#8B949E" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Nginx</text>
+
+  <rect x="650" y="236" width="80" height="32" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="650" y="236" width="80" height="2" rx="1" fill="#7EE787" opacity="0.4"/>
+  <text x="690" y="257" fill="#8B949E" font-family="Consolas,monospace" font-size="13" text-anchor="middle">Postman</text>
+
+</svg>

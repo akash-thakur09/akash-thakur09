@@ -1,0 +1,151 @@
+<svg width="900" height="420" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#79C0FF"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7EE787"/>
+      <stop offset="100%" stop-color="#56D364"/>
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BC8CFF"/>
+      <stop offset="100%" stop-color="#D2A8FF"/>
+    </linearGradient>
+    <linearGradient id="barOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFA657"/>
+      <stop offset="100%" stop-color="#FFD597"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card background -->
+  <rect width="900" height="420" rx="16" fill="#161B22" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- LEFT COLUMN: Frontend & Backend (0-420) -->
+
+  <!-- FRONTEND label -->
+  <text x="40" y="44" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">FRONTEND</text>
+  <line x1="40" y1="50" x2="390" y2="50" stroke="#21262D" stroke-width="1"/>
+
+  <!-- React -->
+  <text x="40" y="76" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">React</text>
+  <text x="370" y="76" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">90%</text>
+  <rect x="40" y="82" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="82" width="306" height="6" rx="3" fill="url(#barBlue)" filter="url(#glow)"/>
+
+  <!-- TypeScript -->
+  <text x="40" y="110" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">TypeScript</text>
+  <text x="370" y="110" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">85%</text>
+  <rect x="40" y="116" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="116" width="289" height="6" rx="3" fill="url(#barBlue)" filter="url(#glow)"/>
+
+  <!-- Next.js -->
+  <text x="40" y="144" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Next.js</text>
+  <text x="370" y="144" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">75%</text>
+  <rect x="40" y="150" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="150" width="255" height="6" rx="3" fill="url(#barBlue)" filter="url(#glow)"/>
+
+  <!-- Tailwind -->
+  <text x="40" y="178" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Tailwind CSS</text>
+  <text x="370" y="178" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">88%</text>
+  <rect x="40" y="184" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="184" width="299" height="6" rx="3" fill="url(#barBlue)" filter="url(#glow)"/>
+
+  <!-- BACKEND label -->
+  <text x="40" y="228" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">BACKEND</text>
+  <line x1="40" y1="234" x2="390" y2="234" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Node.js -->
+  <text x="40" y="260" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Node.js</text>
+  <text x="370" y="260" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">88%</text>
+  <rect x="40" y="266" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="266" width="299" height="6" rx="3" fill="url(#barGreen)" filter="url(#glow)"/>
+
+  <!-- NestJS -->
+  <text x="40" y="294" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">NestJS</text>
+  <text x="370" y="294" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">80%</text>
+  <rect x="40" y="300" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="300" width="272" height="6" rx="3" fill="url(#barGreen)" filter="url(#glow)"/>
+
+  <!-- FastAPI -->
+  <text x="40" y="328" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">FastAPI</text>
+  <text x="370" y="328" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">75%</text>
+  <rect x="40" y="334" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="334" width="255" height="6" rx="3" fill="url(#barGreen)" filter="url(#glow)"/>
+
+  <!-- PostgreSQL -->
+  <text x="40" y="362" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">PostgreSQL</text>
+  <text x="370" y="362" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">82%</text>
+  <rect x="40" y="368" width="340" height="6" rx="3" fill="#21262D"/>
+  <rect x="40" y="368" width="279" height="6" rx="3" fill="url(#barGreen)" filter="url(#glow)"/>
+
+  <!-- Vertical divider -->
+  <line x1="450" y1="20" x2="450" y2="400" stroke="#21262D" stroke-width="1"/>
+
+  <!-- RIGHT COLUMN: AI/ML & DevOps -->
+
+  <!-- AI/ML label -->
+  <text x="490" y="44" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">AI / ML</text>
+  <line x1="490" y1="50" x2="860" y2="50" stroke="#21262D" stroke-width="1"/>
+
+  <!-- LangChain -->
+  <text x="490" y="76" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">LangChain</text>
+  <text x="840" y="76" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">65%</text>
+  <rect x="490" y="82" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="82" width="234" height="6" rx="3" fill="url(#barPurple)" filter="url(#glow)"/>
+
+  <!-- LangGraph -->
+  <text x="490" y="110" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">LangGraph</text>
+  <text x="840" y="110" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">55%</text>
+  <rect x="490" y="116" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="116" width="198" height="6" rx="3" fill="url(#barPurple)" filter="url(#glow)"/>
+
+  <!-- RAG -->
+  <text x="490" y="144" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">RAG Pipelines</text>
+  <text x="840" y="144" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">60%</text>
+  <rect x="490" y="150" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="150" width="216" height="6" rx="3" fill="url(#barPurple)" filter="url(#glow)"/>
+
+  <!-- Prompt Eng -->
+  <text x="490" y="178" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Prompt Engineering</text>
+  <text x="840" y="178" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">72%</text>
+  <rect x="490" y="184" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="184" width="259" height="6" rx="3" fill="url(#barPurple)" filter="url(#glow)"/>
+
+  <!-- DEVOPS label -->
+  <text x="490" y="228" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="11"
+        font-weight="600" letter-spacing="2">DEVOPS &amp; TOOLS</text>
+  <line x1="490" y1="234" x2="860" y2="234" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Docker -->
+  <text x="490" y="260" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Docker</text>
+  <text x="840" y="260" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">78%</text>
+  <rect x="490" y="266" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="266" width="281" height="6" rx="3" fill="url(#barOrange)" filter="url(#glow)"/>
+
+  <!-- GitHub Actions -->
+  <text x="490" y="294" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">GitHub Actions</text>
+  <text x="840" y="294" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">70%</text>
+  <rect x="490" y="300" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="300" width="252" height="6" rx="3" fill="url(#barOrange)" filter="url(#glow)"/>
+
+  <!-- Linux -->
+  <text x="490" y="328" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Linux / Nginx</text>
+  <text x="840" y="328" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">72%</text>
+  <rect x="490" y="334" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="334" width="259" height="6" rx="3" fill="url(#barOrange)" filter="url(#glow)"/>
+
+  <!-- Redis -->
+  <text x="490" y="362" fill="#F0F6FC" font-family="Segoe UI,sans-serif" font-size="14">Redis</text>
+  <text x="840" y="362" fill="#8B949E" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">75%</text>
+  <rect x="490" y="368" width="360" height="6" rx="3" fill="#21262D"/>
+  <rect x="490" y="368" width="270" height="6" rx="3" fill="url(#barOrange)" filter="url(#glow)"/>
+
+</svg>

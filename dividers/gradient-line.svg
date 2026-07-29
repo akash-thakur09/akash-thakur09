@@ -1,0 +1,26 @@
+<svg width="900" height="24" viewBox="0 0 900 24" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#58A6FF" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#BC8CFF" stop-opacity="0.5"/>
+      <stop offset="80%" stop-color="#58A6FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lineGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="11" width="900" height="1" fill="url(#lineGrad)" filter="url(#lineGlow)"/>
+  <!-- animated shimmer -->
+  <rect x="-300" y="10" width="200" height="3" rx="1.5" fill="#58A6FF" opacity="0.4" filter="url(#lineGlow)">
+    <animate attributeName="x" values="-300;1200" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+  <!-- center diamond accent -->
+  <polygon points="450,8 455,12 450,16 445,12" fill="#21262D"/>
+  <polygon points="450,9 454,12 450,15 446,12" fill="#30363D"/>
+</svg>
